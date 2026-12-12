@@ -1,0 +1,14 @@
+/build*/
+/out/
+/cmake-build-*/
+/.vs/
+/.idea/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.class
+/results*.csv
+/results/
+/config.local.json
+.env
